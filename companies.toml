@@ -1498,3 +1498,13 @@ provider = "ashby"
 slug = "truelayer"
 url = "https://jobs.ashbyhq.com/truelayer"
 enabled = true
+
+# Auto-promoted by scripts/discover_companies.py on 2026-11-12 14:33:55 UTC.
+# Live-board promotion thresholds were applied before writing these boards.
+
+[[companies]]
+company = "Baseten"
+provider = "ashby"
+slug = "baseten"
+url = "https://jobs.ashbyhq.com/baseten"
+enabled = true
