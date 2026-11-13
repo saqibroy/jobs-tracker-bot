@@ -1508,3 +1508,13 @@ provider = "ashby"
 slug = "baseten"
 url = "https://jobs.ashbyhq.com/baseten"
 enabled = true
+
+# Auto-promoted by scripts/discover_companies.py on 2026-11-13 13:52:48 UTC.
+# Live-board promotion thresholds were applied before writing these boards.
+
+[[companies]]
+company = "Paddle"
+provider = "ashby"
+slug = "paddle"
+url = "https://jobs.ashbyhq.com/paddle"
+enabled = true
