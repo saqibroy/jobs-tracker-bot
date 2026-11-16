@@ -1518,3 +1518,13 @@ provider = "ashby"
 slug = "paddle"
 url = "https://jobs.ashbyhq.com/paddle"
 enabled = true
+
+# Auto-promoted by scripts/discover_companies.py on 2026-11-16 14:37:24 UTC.
+# Live-board promotion thresholds were applied before writing these boards.
+
+[[companies]]
+company = "Userlane"
+provider = "personio"
+slug = "userlane"
+url = "https://userlane.jobs.personio.de"
+enabled = true
