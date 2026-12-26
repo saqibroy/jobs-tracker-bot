@@ -1528,3 +1528,13 @@ provider = "personio"
 slug = "userlane"
 url = "https://userlane.jobs.personio.de"
 enabled = true
+
+# Auto-promoted by scripts/discover_companies.py on 2026-12-26 12:22:54 UTC.
+# Live-board promotion thresholds were applied before writing these boards.
+
+[[companies]]
+company = "Labelbox"
+provider = "greenhouse"
+slug = "labelbox"
+url = "https://job-boards.greenhouse.io/labelbox"
+enabled = true
